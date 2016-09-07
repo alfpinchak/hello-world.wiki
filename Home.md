@@ -4,4 +4,6 @@ This test failed with pdf file located on our Toshiba C: drive.
 
 Test of a link:  [Link Text] (https://help.github.com/articles/adding-links-to-wikis/).
 
+Test of image again.  ![NASA Trade Mag.](http://magz.tradepub.com/free/nasa/?p=nasa)
+
 
