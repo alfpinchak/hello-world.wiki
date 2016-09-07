@@ -1,5 +1,6 @@
 Welcome to the hello-world wiki!  
-This is a test of a simple text page added to our Wiki.  We will try out the add image feature.  
+This is a test of a simple text page added to our Wiki.  We will try out the add image feature.   
+This test failed with pdf file located on our Toshiba C: drive. 
 
 Test of a link:  [Link Text] (https://help.github.com/articles/adding-links-to-wikis/).
 
