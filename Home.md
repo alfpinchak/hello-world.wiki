@@ -8,6 +8,9 @@ Test of image/text URL again.  [NASA Trade Mag.] (http://magz.tradepub.com/free/
 
 Test of Journal articles from Anesthesiology, etc. [Anes2016/08 Perioperative Visual Loss] (http://anesthesiology.pubs.asahq.org/article.aspx?articleid=2532281) 
 
+Test of image/text URL again.  [Map of Europe] (https://www.google.com/maps/place/Italy/@45.9617255,3.449668,5z/data=!4m5!3m4!1s0x12d4fe82448dd203:0xe22cf55c24635e6f!8m2!3d41.87194!4d12.56738)   
+
+
 See if you can enter new text and/or put in some additional articles, figures, pdf files etc.
 Thanks for your assistance.  I will try to send something on this resident Wiki system to MHMC Research Day abstracts.  Just type your name on this page and click "Save Page" below (Green Icon) - you will be a co-author unless you specify otherwise.  
 Alf  
