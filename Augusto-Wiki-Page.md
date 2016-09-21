@@ -5,4 +5,4 @@ http://www.theaba.org/PDFs/BASIC-Exam/Basic-and-Advanced-ContentOutline
 
 Link syntax: "[LinkText(used as icon)] (URL for Link Source)"
 
-[ABA/BASIC-Exam..ContentOutline] (http://www.theaba.org/PDFs/BASIC-Exam/Basic-and-Advanced-ContentOutline)
+Some prelim comment here, then enter Markdown syntax [ABA/BASIC-Exam..ContentOutline] (http://www.theaba.org/PDFs/BASIC-Exam/Basic-and-Advanced-ContentOutline)
