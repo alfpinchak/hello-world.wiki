@@ -14,7 +14,8 @@ Good idea on inserting articles here. I included a link with a clever nasal trum
 Wags
 
 Test of moving images into a wiki repository and then linking to the repository images from the wiki pages.
-[ResDay Poster](images/ResDay2016E_NEW Standard SIX footPoster_template (42).ppt)
+[![ResDay Poster](wiki/images/vauglew.jpg)](images/ResDay2016E_NEW Standard SIX footPoster_template (42).ppt)
+
 
 Add an image without "wiki/" prefix
 ![Test image](images/vauglew3.jpg)
