@@ -14,7 +14,7 @@ Good idea on inserting articles here. I included a link with a clever nasal trum
 Wags
 
 Test of moving images into a wiki repository and then linking to the repository images from the wiki pages.
-[[blob/master/images/ResDay2016E_NEW Standard SIX footPoster_template (42).ppt [ResDayPoster2016]]
+[blob/master/images/ResDay2016E_NEW Standard SIX footPoster_template (42).ppt]
 
 
 
