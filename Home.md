@@ -13,6 +13,12 @@ Test of image/text URL again.  [Map of Europe] (https://www.google.com/maps/plac
 Good idea on inserting articles here. I included a link with a clever nasal trumpet article.  (http://anesthesiology.pubs.asahq.org/article.aspx?articleid=2492128)  
 Wags
 
+Test of moving images into a wiki repository and then linking to the repository images from the wiki pages.
+[[images/ResDay2016E_NEW Standard SIX footPoster_template (42).ppt [ResDayPoster2016]]
+
+
+
+
 See if you can enter new text and/or put in some additional articles, figures, pdf files etc.
 Thanks for your assistance.  I will try to send something on this resident Wiki system to MHMC Research Day abstracts.  Just type your name on this page and click "Save Page" below (Green Icon) - you will be a co-author unless you specify otherwise.  
 Alf  
