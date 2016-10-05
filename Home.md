@@ -17,10 +17,11 @@ Test of moving images into a wiki repository and then linking to the repository 
 [ResDay Poster] (images/ResDay2016E_NEW Standard SIX footPoster_template (42).ppt)
 
 
-Add an image without "wiki/" prefix
+Add an image without "wiki/" prefix in the image path data, but having an overall '!' prefix:  
+
 ![Test image1](images/vauglew3.jpg)
 
-Add an image with "wiki/" prefix
+Add an image with "wiki/" prefix in the image path data, but having an overall '!' prefix:
 ![Test image2](wiki/images/vauglew3.jpg)
 
 See if you can enter new text and/or put in some additional articles, figures, pdf files etc.
