@@ -22,7 +22,7 @@ Add an image without "wiki/" prefix in the image path data, but having an overal
 ![Test image1](images/vauglew3.jpg)
 
 Add an image with "wiki/" prefix in the image path data, but having an overall '!' prefix:
-![Test image2](wiki/images/vauglew3.jpg)
+[Test image2](wiki/images/vauglew3.jpg)
 
 See if you can enter new text and/or put in some additional articles, figures, pdf files etc.
 Thanks for your assistance.  I will try to send something on this resident Wiki system to MHMC Research Day abstracts.  Just type your name on this page and click "Save Page" below (Green Icon) - you will be a co-author unless you specify otherwise.  
