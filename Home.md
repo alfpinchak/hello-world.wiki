@@ -1,4 +1,5 @@
-Welcome to the hello-world wiki!  
+Welcome to the hello-world wiki!  This is the Wiki Home Page.   
+
 This is a test of a simple text page added to our Wiki.  We will try out the add image feature.   
 This test failed with pdf file located on our Toshiba C: drive. 
 
@@ -30,6 +31,10 @@ Alf
 
 2016/09/16  10:11 ACP
 Will now try to add additional pages to this Wiki.
+
+2016-10-14 00:50:43 ACP  Will add a link to an NSF page: "The National Science Foundation (NSF) has awarded $18 million to nine teams of engineering-led, interdisciplinary researchers to break the conventional ways in which light and acoustic waves propagate.    
+[NSF Link Light/Acoustic Waves](https://www.nsf.gov/news/news_summ.jsp?cntn_id=189493&org=NSF&from=news)
+
 
  
 
